@@ -32,4 +32,4 @@ def test_get_tasks():
 
     assert "tasks" in data
     assert len(data["tasks"]) == 2
-    assert data["tasks"][0]["title"] == "wrong title"  # This assertion is intentionally incorrect to demonstrate a failing test
+    assert data["tasks"][0]["title"] == "Learn Python"
