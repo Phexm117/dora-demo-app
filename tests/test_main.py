@@ -21,3 +21,15 @@ def test_health():
     assert response.json() == {
         "status": "healthy"
     }
+
+
+def test_get_tasks():
+    response = client.get("/tasks")
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert "tasks" in data
+    assert len(data["tasks"]) == 2
+    assert data["tasks"][0]["title"] == "Learn Python"
