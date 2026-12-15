@@ -21,3 +21,26 @@ def health_check():
     return {
         "status": "healthy"
     }
+
+
+# ตัวอย่างข้อมูลรายการงาน
+tasks = [
+    {
+        "id": 1,
+        "title": "Learn Python",
+        "completed": False
+    },
+    {
+        "id": 2,
+        "title": "Learn Git",
+        "completed": True
+    }
+]
+
+
+# แสดงรายการงานทั้งหมด
+@app.get("/tasks")
+def get_tasks():
+    return {
+        "tasks": tasks
+    }
